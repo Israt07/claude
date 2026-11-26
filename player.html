@@ -17,6 +17,14 @@
       font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'Nirmala UI', sans-serif
     }
 
+    .rec #bar {
+      display: none
+    }
+
+    .rec #wrap {
+      height: 100vh
+    }
+
     #wrap {
       position: relative;
       overflow: hidden;
@@ -197,6 +205,8 @@
       fit();
       renderShot(0);
       document.getElementById('play').onclick = play;
+window.TOTAL_MS = story.shots.reduce(function (a, s) { return a + duration(s); }, 0);
+if (location.search.indexOf('rec') > -1) { document.body.classList.add('rec'); fit(); setTimeout(play, 500); }
     }).catch(function (e) {
       console.error(e);
       document.getElementById('info').textContent = 'Could not load story.json';

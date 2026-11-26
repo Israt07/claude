@@ -8,14 +8,14 @@
           "desc": "old man with white hair and glasses, lungi",
           "x": 250,
           "y": 830,
-          "pose": "stand"
+          "pose": "stand", "w": 340
         },
         {
           "id": "b",
           "desc": "young man in panjabi and white cap",
           "x": 480,
           "y": 830,
-          "pose": "stand"
+          "pose": "stand", "w": 340
         }
       ],
       "bubble": {
@@ -31,7 +31,7 @@
           "desc": "village woman in saree",
           "x": 360,
           "y": 800,
-          "pose": "stand"
+          "pose": "stand", "w": 340
         }
       ],
       "props": [
@@ -55,7 +55,7 @@
           "desc": "young man in panjabi and white cap",
           "x": 360,
           "y": 830,
-          "pose": "stand"
+          "pose": "stand", "w": 340
         }
       ],
       "bubble": {
