@@ -1,0 +1,67 @@
+{
+  "shots": [
+    {
+      "bg": "villageYard",
+      "chars": [
+        {
+          "id": "a",
+          "desc": "old man with white hair and glasses, lungi",
+          "x": 250,
+          "y": 830,
+          "pose": "stand"
+        },
+        {
+          "id": "b",
+          "desc": "young man in panjabi and white cap",
+          "x": 480,
+          "y": 830,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "a",
+        "text": "আজ বাড়িতে সবাই আসবে।"
+      }
+    },
+    {
+      "bg": "interiorWall",
+      "chars": [
+        {
+          "id": "a",
+          "desc": "village woman in saree",
+          "x": 360,
+          "y": 800,
+          "pose": "stand"
+        }
+      ],
+      "props": [
+        {
+          "name": "calendar",
+          "x": 580,
+          "y": 380,
+          "w": 130
+        }
+      ],
+      "bubble": {
+        "who": "a",
+        "text": "তারিখটা মনে আছে তো?"
+      }
+    },
+    {
+      "bg": "villageYard",
+      "chars": [
+        {
+          "id": "b",
+          "desc": "young man in panjabi and white cap",
+          "x": 360,
+          "y": 830,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "b",
+        "text": "হ্যাঁ, আমি আসছি।"
+      }
+    }
+  ]
+}

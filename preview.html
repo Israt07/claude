@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Preview</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #f6f6f6;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .item {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .item b {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .bg svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .prop svg {
+      width: 100%;
+      height: 160px;
+      display: block;
+    }
+  </style>
+  <script src="scenes.js"></script>
+</head>
+
+<body>
+  <h1>Backgrounds</h1>
+  <div class="grid" id="bgGrid"></div>
+  <h1>Props</h1>
+  <div class="grid" id="propGrid"></div>
+  <script>
+    function render(containerId, items, cls) {
+      var box = document.getElementById(containerId);
+      Object.keys(items).forEach(function (name) {
+        var div = document.createElement('div');
+        div.className = 'item ' + cls;
+        div.innerHTML = '<b>' + name + '</b>' + items[name]();
+        var svg = div.querySelector('svg');
+        if (svg) {
+          svg.removeAttribute('width');
+          svg.removeAttribute('height');
+          svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+        }
+        box.appendChild(div);
+      });
+    }
+    render('bgGrid', window.BACKGROUNDS, 'bg');
+    render('propGrid', window.PROPS, 'prop');
+  </script>
+</body>
+
+</html>

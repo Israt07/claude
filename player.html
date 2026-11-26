@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Player</title>
+  <style>
+    html,
+    body {
+      margin: 0;
+      height: 100%;
+      background: #222;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'Nirmala UI', sans-serif
+    }
+
+    #wrap {
+      position: relative;
+      overflow: hidden;
+      background: #fff;
+      aspect-ratio: 720/900;
+      height: calc(100vh - 70px)
+    }
+
+    #stage {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 720px;
+      height: 900px;
+      transform-origin: 0 0
+    }
+
+    .bg {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 720px;
+      height: 900px
+    }
+
+    .bg svg {
+      width: 100%;
+      height: 100%;
+      display: block
+    }
+
+    .item {
+      position: absolute;
+      transform-origin: 50% 100%
+    }
+
+    .item svg {
+      width: 100%;
+      height: auto;
+      display: block
+    }
+
+    .bubble {
+      position: absolute;
+      max-width: 420px;
+      background: #fff;
+      color: #111;
+      border-radius: 22px;
+      padding: 14px 22px;
+      font-size: 34px;
+      line-height: 1.35;
+      text-align: center;
+      box-shadow: 0 2px 0 rgba(0, 0, 0, .25);
+      transform: translateX(-50%)
+    }
+
+    .bubble:after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -14px;
+      margin-left: -14px;
+      border: 14px solid transparent;
+      border-top-color: #fff;
+      border-bottom: 0
+    }
+
+    #bar {
+      margin-top: 10px;
+      color: #ddd;
+      font-size: 14px
+    }
+
+    button {
+      font-size: 16px;
+      padding: 6px 18px;
+      margin-right: 12px
+    }
+  </style>
+  <script src="scenes.js"></script>
+  <script src="characters.js"></script>
+</head>
+
+<body>
+  <div id="wrap">
+    <div id="stage"></div>
+  </div>
+  <div id="bar"><button id="play">Play</button><span id="info"></span></div>
+  <script>
+    var story = null, timer = null;
+    var stage = document.getElementById('stage');
+    var wrap = document.getElementById('wrap');
+
+    function fit() {
+      var s = wrap.clientWidth / 720;
+      stage.style.transform = 'scale(' + s + ')';
+    }
+    window.addEventListener('resize', fit);
+
+    function charSvg(c) {
+      try {
+        if (typeof window.drawCharacter === 'function') {
+          var out = window.drawCharacter(c.desc || '', c.pose || 'stand');
+          if (typeof out === 'string' && out.indexOf('<svg') === -1) out = '<svg viewBox="0 0 400 520">' + out + '</svg>';
+          if (out) return out;
+        }
+      } catch (e) { console.error('drawCharacter failed:', e); }
+      return '<svg viewBox="0 0 100 200"><circle cx="50" cy="30" r="22" fill="#d9a066"/><rect x="25" y="55" width="50" height="95" rx="12" fill="#5b7fa6"/><rect x="30" y="150" width="14" height="45" fill="#333"/><rect x="56" y="150" width="14" height="45" fill="#333"/></svg>';
+    }
+
+    function place(html, x, y, w, scale) {
+      var d = document.createElement('div');
+      d.className = 'item';
+      d.style.width = w + 'px';
+      d.style.left = (x - w / 2) + 'px';
+      d.innerHTML = html;
+      stage.appendChild(d);
+      var h = d.offsetHeight;
+      d.style.top = (y - h) + 'px';
+      d.style.transform = 'scale(' + (scale || 1) + ')';
+      return { el: d, top: y - h * (scale || 1), x: x };
+    }
+
+    function renderShot(i) {
+      var shot = story.shots[i];
+      stage.innerHTML = '';
+      var bg = document.createElement('div');
+      bg.className = 'bg';
+      var fn = window.BACKGROUNDS && window.BACKGROUNDS[shot.bg];
+      bg.innerHTML = fn ? fn() : '';
+      stage.appendChild(bg);
+
+      (shot.props || []).forEach(function (p) {
+        var f = window.PROPS && window.PROPS[p.name];
+        if (f) place(f(), p.x, p.y, p.w || 200, p.scale);
+      });
+
+      var pos = {};
+      (shot.chars || []).forEach(function (c) {
+        var r = place(charSvg(c), c.x, c.y, c.w || 260, c.scale);
+        if (c.id) pos[c.id] = r;
+      });
+
+      if (shot.bubble && shot.bubble.text) {
+        var b = document.createElement('div');
+        b.className = 'bubble';
+        b.textContent = shot.bubble.text;
+        var who = pos[shot.bubble.who];
+        var bx = who ? Math.min(Math.max(who.x, 230), 490) : 360;
+        stage.appendChild(b);
+        var by = who ? who.top - b.offsetHeight - 30 : 120;
+        b.style.left = bx + 'px';
+        b.style.top = Math.max(20, by) + 'px';
+      }
+      document.getElementById('info').textContent = 'Shot ' + (i + 1) + ' / ' + story.shots.length;
+    }
+
+    function duration(shot) {
+      if (shot.dur) return shot.dur * 1000;
+      var t = (shot.bubble && shot.bubble.text) ? shot.bubble.text.length : 0;
+      return Math.max(2000, t * 80 + 1200);
+    }
+
+    function play() {
+      clearTimeout(timer);
+      var i = 0;
+      (function next() {
+        if (i >= story.shots.length) return;
+        renderShot(i);
+        var d = duration(story.shots[i]);
+        i++;
+        timer = setTimeout(next, d);
+      })();
+    }
+
+    fetch('story.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (j) {
+      story = j;
+      fit();
+      renderShot(0);
+      document.getElementById('play').onclick = play;
+    }).catch(function (e) {
+      console.error(e);
+      document.getElementById('info').textContent = 'Could not load story.json';
+    });
+  </script>
+</body>
+
+</html>
