@@ -4,63 +4,282 @@
       "bg": "villageYard",
       "chars": [
         {
-          "id": "a",
-          "desc": "old man with white hair and glasses, lungi",
-          "x": 250,
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi",
+          "x": 360,
           "y": 830,
-          "pose": "stand", "w": 340
-        },
-        {
-          "id": "b",
-          "desc": "young man in panjabi and white cap",
-          "x": 480,
-          "y": 830,
-          "pose": "stand", "w": 340
+          "w": 330,
+          "pose": "stand"
         }
       ],
       "bubble": {
-        "who": "a",
-        "text": "আজ বাড়িতে সবাই আসবে।"
+        "text": "রিনার স্বামী করিম তিন বছর ধরে প্রবাসে।"
       }
     },
     {
       "bg": "interiorWall",
       "chars": [
         {
-          "id": "a",
-          "desc": "village woman in saree",
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, holding a phone",
           "x": 360,
-          "y": 800,
-          "pose": "stand", "w": 340
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
         }
       ],
       "props": [
         {
           "name": "calendar",
-          "x": 580,
-          "y": 380,
+          "x": 600,
+          "y": 430,
           "w": 130
         }
       ],
       "bubble": {
-        "who": "a",
-        "text": "তারিখটা মনে আছে তো?"
+        "who": "r",
+        "text": "প্রতি মাসে টাকা আসে, তবুও আমার মন ভরে না।"
+      }
+    },
+    {
+      "bg": "interiorWall",
+      "chars": [
+        {
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, angry",
+          "x": 230,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        },
+        {
+          "id": "m",
+          "desc": "old woman in an olive saree with her head covered and a yellow blouse",
+          "x": 490,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "r",
+        "text": "মা, পাশের বাড়ির বউ নতুন সোনার চেইন পরেছে!"
+      }
+    },
+    {
+      "bg": "interiorWall",
+      "chars": [
+        {
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, angry",
+          "x": 230,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        },
+        {
+          "id": "m",
+          "desc": "old woman in an olive saree with her head covered and a yellow blouse, sad",
+          "x": 490,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "m",
+        "text": "বউমা, করিম কত কষ্ট করে টাকা পাঠায়, জানো?"
+      }
+    },
+    {
+      "bg": "interiorWall",
+      "chars": [
+        {
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, angry, holding a phone",
+          "x": 360,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "r",
+        "text": "ঈদে আমার নতুন শাড়ি আর গয়না চাই। ওকে বলে দিচ্ছি।"
+      }
+    },
+    {
+      "bg": "interiorWall",
+      "chars": [
+        {
+          "id": "k",
+          "desc": "young man in a grey shirt with a mustache, sad",
+          "x": 360,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "k",
+        "text": "আচ্ছা রিনা, আমি বেশি কাজ করে পাঠাবো।"
+      }
+    },
+    {
+      "bg": "interiorWall",
+      "chars": [
+        {
+          "id": "k",
+          "desc": "young man in a grey shirt with a mustache, sad",
+          "x": 360,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "text": "সারাদিন কাজ, রাতে শুধু একটুকরো রুটি।"
       }
     },
     {
       "bg": "villageYard",
       "chars": [
         {
-          "id": "b",
-          "desc": "young man in panjabi and white cap",
-          "x": 360,
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi",
+          "x": 230,
           "y": 830,
-          "pose": "stand", "w": 340
+          "w": 330,
+          "pose": "stand"
+        },
+        {
+          "id": "m",
+          "desc": "old woman in an olive saree with her head covered and a yellow blouse, sad",
+          "x": 490,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
         }
       ],
       "bubble": {
-        "who": "b",
-        "text": "হ্যাঁ, আমি আসছি।"
+        "who": "m",
+        "text": "করিম ফোনে বলল, ওর শরীরটা ভালো নেই।"
+      }
+    },
+    {
+      "bg": "villageYard",
+      "chars": [
+        {
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, surprised",
+          "x": 230,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        },
+        {
+          "id": "m",
+          "desc": "old woman in an olive saree with her head covered and a yellow blouse, sad",
+          "x": 490,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "r",
+        "text": "কী! আমাকে তো কিছুই বলেনি!"
+      }
+    },
+    {
+      "bg": "villageYard",
+      "chars": [
+        {
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, sad",
+          "x": 360,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "r",
+        "text": "আমি শুধু নিজের চাওয়ার কথাই ভেবেছি..."
+      }
+    },
+    {
+      "bg": "interiorWall",
+      "chars": [
+        {
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, crying, holding a phone",
+          "x": 360,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "r",
+        "text": "করিম, আমার গয়না লাগবে না। তুমি ভালো থেকো।"
+      }
+    },
+    {
+      "bg": "interiorWall",
+      "chars": [
+        {
+          "id": "k",
+          "desc": "young man in a grey shirt with a mustache, happy",
+          "x": 360,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "who": "k",
+        "text": "রিনা, তোমার এই কথাতেই আমার সব ক্লান্তি দূর হয়ে গেল।"
+      }
+    },
+    {
+      "bg": "villageYard",
+      "chars": [
+        {
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, happy",
+          "x": 230,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        },
+        {
+          "id": "m",
+          "desc": "old woman in an olive saree with her head covered and a yellow blouse",
+          "x": 490,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "text": "সেদিন রিনা বুঝল, ভালোবাসা মানে দামি উপহার নয়, পাশে থাকা।"
+      }
+    },
+    {
+      "bg": "villageYard",
+      "chars": [
+        {
+          "id": "r",
+          "desc": "young woman in a blue saree with sleek black hair and a bindi, happy",
+          "x": 360,
+          "y": 830,
+          "w": 330,
+          "pose": "stand"
+        }
+      ],
+      "bubble": {
+        "text": "আমরাও কি কখনো নিজের চাওয়ায় কারও কষ্ট দেখতে ভুলে যাই?"
       }
     }
   ]

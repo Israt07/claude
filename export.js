@@ -1,8 +1,9 @@
 const { chromium } = require('playwright');
-const fs = require('fs');
+const { spawn } = require('child_process');
+
+const FPS = 15; // animation frames per second in the video
 
 (async () => {
-    fs.mkdirSync('frames', { recursive: true });
     const browser = await chromium.launch({ channel: 'msedge' });
     const page = await browser.newPage({ viewport: { width: 720, height: 900 } });
     await page.goto('http://localhost:8000/player.html');
@@ -10,18 +11,29 @@ const fs = require('fs');
     await page.waitForFunction('window.story && window.story.shots');
     await page.evaluate('fit()');
 
-    const n = await page.evaluate('story.shots.length');
-    let list = '';
-    for (let i = 0; i < n; i++) {
-        await page.evaluate('renderShot(' + i + ')');
-        await page.waitForTimeout(300);
-        await page.locator('#wrap').screenshot({ path: 'frames/shot' + i + '.png' });
-        const dur = await page.evaluate('duration(story.shots[' + i + ']) / 1000');
-        list += "file 'shot" + i + ".png'\nduration " + dur + "\n";
-    }
-    list += "file 'shot" + (n - 1) + ".png'\n";
-    fs.writeFileSync('frames/list.txt', list);
+    // Frames go straight into ffmpeg, so nothing is written to disk except video.mp4
+    const ff = spawn('ffmpeg', [
+        '-y', '-loglevel', 'error',
+        '-f', 'image2pipe', '-c:v', 'png', '-framerate', String(FPS), '-i', '-',
+        '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-r', '30', 'video.mp4'
+    ], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const done = new Promise((res) => ff.on('close', res));
 
+    const n = await page.evaluate('story.shots.length');
+    let frames = 0;
+    for (let i = 0; i < n; i++) {
+        const dur = await page.evaluate('shotDur(' + i + ')');
+        const count = Math.max(1, Math.round(dur * FPS));
+        for (let f = 0; f < count; f++) {
+            await page.evaluate('renderFrame(' + i + ',' + (f / FPS) + ')');
+            const buf = await page.locator('#wrap').screenshot({ type: 'png' });
+            await new Promise((r) => ff.stdin.write(buf, r));
+            frames++;
+        }
+        console.log('shot ' + (i + 1) + '/' + n + ' done');
+    }
+    ff.stdin.end();
+    await done;
     await browser.close();
-    console.log('Frames done:', n, 'shots');
+    console.log('Done. video.mp4 written (' + frames + ' frames, ' + (frames / FPS).toFixed(1) + 's).');
 })();
