@@ -29,6 +29,7 @@
   .c .pv{height:150px;background:#e3ecd2;border-radius:8px;display:flex;justify-content:center;align-items:flex-end;overflow:hidden}
   .c .pv svg{height:100%;width:auto;display:block}
   .c b{display:block;margin-top:5px;font-size:15px} .c code{font-size:11px;color:var(--mu)}
+  .c .ed{display:inline-block;margin-top:4px;font-size:11px;color:var(--ac);font-weight:600}
   label{display:block;font-size:12px;color:var(--mu);margin:10px 0 3px}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .hint{font-size:12px;color:var(--mu);margin:6px 0 0}
@@ -83,9 +84,9 @@
         <textarea id="fDesc" placeholder="e.g. man with a black mustache in a white panjabi"></textarea>
         <details><summary>Words the studio understands</summary>
           <p><b>Who:</b> boy, girl, man, woman, old/elder, child, farmer, grandmother…</p>
-          <p><b>Clothes:</b> saree, kameez, panjabi (fatua), lungi, shirt, shorts — with colors: “red saree”, “blue shirt”, “yellow blouse”, “white panjabi”.</p>
-          <p><b>Hair and head:</b> sleek, braids, bun, bob, ponytail, bald, waist-length; topi / cap, tokai, pallu (head covered), turban; “black hair”.</p>
-          <p><b>Extras:</b> mustache, beard, long beard, glasses, bindi, kolshi, gamchha, phone, necklace, earrings, nose pin, barefoot, chubby, slim; skin: light, medium, tan, brown, dark.</p>
+          <p><b>Clothes:</b> saree, kameez, frock (or “plain frock” / “poor”), panjabi (fatua), lungi, shirt, shorts — with colors: “red saree”, “pink frock”, “blue shirt”, “yellow blouse”, “white panjabi”.</p>
+          <p><b>Hair and head:</b> sleek, braids, bun, bob, ponytail, bald, waist-length; topi / cap, tokai, pallu (head covered), turban, hairband (“red hairband”); “black hair”.</p>
+          <p><b>Extras:</b> mustache, beard, long beard, glasses, bindi, kolshi, gamchha, phone, necklace, earrings, nose pin, bangles, hair flower, shoes, barefoot, chubby, slim; skin: light, medium, tan, brown, dark.</p>
           <p>Use the fine-tune controls below for exact colors and options. They override the description.</p>
         </details>
 
@@ -103,6 +104,7 @@
         <div id="used"></div>
 
         <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">
+          <button id="btnSave2" disabled>Save</button>
           <button class="s" id="btnDup">Duplicate</button>
           <button class="d" id="btnDel">Delete</button>
         </div>
@@ -139,6 +141,7 @@ function updateStatus() {
   else if (dirty()) { s.textContent = 'Unsaved changes'; s.className = 'dirty'; }
   else { s.textContent = 'All changes saved'; s.className = 'ok'; }
   $('btnSave').disabled = !apiOk || !dirty();
+  $('btnSave2').disabled = !apiOk || !dirty();
   $('btnPush').disabled = !apiOk;
 }
 function log(t) { var l = $('log'); l.style.display = t ? 'block' : 'none'; l.textContent = t || ''; }
@@ -180,7 +183,7 @@ function renderList() {
   $('count').textContent = Object.keys(lib).length + ' characters' + (keys.length !== Object.keys(lib).length ? ' (' + keys.length + ' shown)' : '');
   keys.forEach(function (k) {
     var c = document.createElement('div'); c.className = 'c' + (k === cur ? ' sel' : '');
-    c.innerHTML = '<div class="pv"></div><b></b><code></code>';
+    c.innerHTML = '<div class="pv"></div><b></b><code></code><div class="ed">Edit</div>';
     c.querySelector('b').textContent = lib[k].name || k; c.querySelector('code').textContent = k;
     c.onclick = function () { select(k); };
     box.appendChild(c); thumb(c.querySelector('.pv'), lib[k]);
@@ -189,8 +192,8 @@ function renderList() {
 
 // ---------- fine-tune controls ----------
 var SELECTS = ['age', 'style', 'outfit', 'hat', 'build'];
-var COLORS = ['skin', 'hair', 'shirt', 'pants', 'blouse'];
-var COLOR_LABEL = { skin: 'Skin', hair: 'Hair color', shirt: 'Saree / shirt / head cover', pants: 'Pants / lungi / border', blouse: 'Blouse' };
+var COLORS = ['skin', 'hair', 'shirt', 'pants', 'blouse', 'band'];
+var COLOR_LABEL = { skin: 'Skin', hair: 'Hair color', shirt: 'Saree / frock / shirt / head cover', pants: 'Pants / lungi / border', blouse: 'Blouse', band: 'Hairband' };
 var SKIP_CK = { sleeping: 1, sitting: 1, mat: 1, toon: 1 };
 function buildFineTune() {
   var h = '';
@@ -281,7 +284,7 @@ $('btnDel').onclick = function () {
   delete lib[cur]; cur = null; $('form').style.display = 'none'; $('none').style.display = 'block'; items = []; renderList(); updateStatus();
 };
 $('search').oninput = renderList;
-$('btnSave').onclick = save; $('btnPush').onclick = savePush; $('btnDl').onclick = download;
+$('btnSave').onclick = save; $('btnSave2').onclick = save; $('btnPush').onclick = savePush; $('btnDl').onclick = download;
 $('anims').innerHTML = ANIMS.map(function (a) { return '<button class="s' + (a === 'idle' ? ' on' : '') + '" data-a="' + a + '">' + a + '</button>'; }).join('');
 $('anims').onclick = function (e) {
   var a = e.target.dataset.a; if (!a) return; animName = a;

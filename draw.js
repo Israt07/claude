@@ -42,13 +42,12 @@ window.animateCharacter = function (root, st, anim, t, talking) {
   if (a === 'walk') { p = Math.sin(t * 6); lL = p * 26; rL = -p * 26; lA = -p * 30 + 4; rA = -p * 30 - 4; bob = -Math.abs(Math.cos(t * 6)) * 5; }
   if (a === 'dance') { p = Math.sin(t * 5); bob = -Math.abs(p) * 10; sway = p * 6; lA = 130 + Math.sin(t * 10) * 25; rA = -130 - Math.cos(t * 10) * 25; lL = p * 14; rL = -p * 14; }
   if (a === 'jump') { j = Math.abs(Math.sin(t * 3)); jump = -j * 70; lA = 140 * j; rA = -140 * j; lL = j * 15; rL = -j * 15; sh = 1 - j * 0.4; }
-  if (a === 'talk') { rA = -35 + Math.sin(t * 3) * 15; }
 
   var k = (t % 3.5) < 0.15 ? 0.1 : 1;
   all.setAttribute('transform', 'translate(0 ' + (bob + (still ? 0 : jump)) + ') rotate(' + sway + ' 200 460)');
   rot(qq('arm0'), lA);
   rot(qq('arm1'), rA);
-  var lk = ['saree', 'lungi', 'fatua'].indexOf(st.outfit) > -1 ? 0.45 : 1;
+  var lk = ['saree', 'lungi', 'fatua', 'frock'].indexOf(st.outfit) > -1 ? 0.45 : 1;
   rot(qq('leg0'), still ? 0 : lL * lk);
   rot(qq('leg1'), still ? 0 : rL * lk);
   var head = qq('head');
