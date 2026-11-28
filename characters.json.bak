@@ -1,7 +1,10 @@
 {
   "rakib": {
     "name": "রাকিব",
-    "desc": "boy with black hair in a green shirt and blue shorts"
+    "desc": "boy with black hair in a green shirt and blue shorts",
+    "set": {
+      "shirt": "#e60000"
+    }
   },
   "rahim": {
     "name": "রহিম",
@@ -12,14 +15,25 @@
   },
   "karim": {
     "name": "করিম চাচা",
-    "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap"
+    "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+    "set": {
+      "pants": "#ffffff",
+      "shirt": "#858585"
+    }
   },
   "salam": {
     "name": "সালাম",
-    "desc": "man with dark skin and a red gamchha in a green panjabi"
+    "desc": "man with dark skin and a red gamchha in a green panjabi",
+    "set": {
+      "pants": "#326076"
+    }
   },
   "jorina": {
     "name": "জরিনা",
     "desc": "woman with light skin in a red saree with a kolshi"
+  },
+  "owl": {
+    "name": "পেঁচা",
+    "desc": "owl"
   }
 }

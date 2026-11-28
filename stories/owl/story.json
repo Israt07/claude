@@ -389,6 +389,15 @@
      "w": 260,
      "pose": "stand",
      "mood": "surprised"
+    },
+    {
+     "id": "owl",
+     "x": 520,
+     "y": 470,
+     "w": 140,
+     "mood": "serious",
+     "anim": "jump",
+     "toY": 825
     }
    ],
    "props": [
@@ -397,13 +406,6 @@
      "x": 540,
      "y": 835,
      "w": 110
-    },
-    {
-     "name": "owl",
-     "x": 520,
-     "y": 470,
-     "w": 130,
-     "toY": 825
     }
    ],
    "bubble": {
@@ -421,16 +423,17 @@
      "w": 260,
      "pose": "stand",
      "mood": "surprised"
-    }
-   ],
-   "props": [
+    },
     {
-     "name": "owl",
+     "id": "owl",
      "x": 520,
      "y": 825,
-     "w": 130
+     "w": 140,
+     "mood": "happy",
+     "anim": "idle"
     }
    ],
+   "props": [],
    "bubble": {
     "who": "boy",
     "text": "পেঁচা তো শুধু ডাকে না, ইঁদুরও ধরে!"
@@ -551,15 +554,17 @@
      "pose": "stand",
      "mood": "angry",
      "anim": "wave"
+    },
+    {
+     "id": "owl",
+     "x": 360,
+     "y": 440,
+     "w": 140,
+     "mood": "surprised",
+     "anim": "idle"
     }
    ],
    "props": [
-    {
-     "name": "owl",
-     "x": 360,
-     "y": 440,
-     "w": 130
-    },
     {
      "name": "torch",
      "x": 186,
@@ -612,18 +617,19 @@
      "pose": "stand",
      "mood": "angry",
      "anim": "wave"
+    },
+    {
+     "id": "owl",
+     "x": 360,
+     "y": 440,
+     "w": 140,
+     "mood": "sad",
+     "anim": "jump",
+     "toX": 690,
+     "toY": 90
     }
    ],
    "props": [
-    {
-     "name": "owl",
-     "x": 360,
-     "y": 440,
-     "w": 130,
-     "toX": 690,
-     "toY": 90,
-     "toScale": 0.3
-    },
     {
      "name": "torch",
      "x": 186,

@@ -87,11 +87,13 @@
           <p><b>Clothes:</b> saree, kameez, frock (or “plain frock” / “poor”), panjabi (fatua), lungi, shirt, shorts — with colors: “red saree”, “pink frock”, “blue shirt”, “yellow blouse”, “white panjabi”.</p>
           <p><b>Hair and head:</b> sleek, braids, bun, bob, ponytail, bald, waist-length; topi / cap, tokai, pallu (head covered), turban, hairband (“red hairband”); “black hair”.</p>
           <p><b>Extras:</b> mustache, beard, long beard, glasses, bindi, kolshi, gamchha, phone, necklace, earrings, nose pin, bangles, hair flower, shoes, barefoot, chubby, slim; skin: light, medium, tan, brown, dark.</p>
+          <p><b>Owl:</b> just write “owl” (or “white owl”, “gray owl”, “black owl”). It gets its own colors below.</p>
           <p>Use the fine-tune controls below for exact colors and options. They override the description.</p>
         </details>
 
         <h2>Fine-tune <button class="s" id="btnReset" style="padding:3px 9px;font-size:12px;margin-left:8px">Reset fine-tune</button></h2>
         <div class="ft" id="ft"></div>
+        <div class="ft" id="ftOwl" style="display:none"></div>
 
         <h2>Preview</h2>
         <div id="stageRow">
@@ -201,10 +203,16 @@ function buildFineTune() {
   COLORS.forEach(function (k) { h += '<label>' + COLOR_LABEL[k] + '<input type="color" data-k="' + k + '"></label>'; });
   Object.keys(meta.CK).forEach(function (k) { if (!SKIP_CK[k]) h += '<label class="ck"><input type="checkbox" data-k="' + k + '">' + meta.CK[k] + '</label>'; });
   $('ft').innerHTML = h;
+  var o = '';
+  [['body', 'Body'], ['belly', 'Belly'], ['eyes', 'Eyes']].forEach(function (c) { o += '<label>' + c[1] + '<input type="color" data-k="' + c[0] + '"></label>'; });
+  $('ftOwl').innerHTML = o;
 }
 function syncFineTune(st) {
   var set = (cur && lib[cur].set) || {};
-  document.querySelectorAll('#ft [data-k]').forEach(function (el) {
+  var owl = st.kind === 'owl';
+  $('ft').style.display = owl ? 'none' : 'grid';
+  $('ftOwl').style.display = owl ? 'grid' : 'none';
+  document.querySelectorAll(owl ? '#ftOwl [data-k]' : '#ft [data-k]').forEach(function (el) {
     var k = el.dataset.k, v = st[k];
     if (el.type === 'checkbox') el.checked = !!v; else el.value = v;
     var box = el.type === 'checkbox' ? el.parentNode : el;
@@ -260,11 +268,13 @@ $('fKey').onchange = function () {
   msg.textContent = inUse ? 'Renamed. Stories that cast the old key must be updated to "' + nk + '".' : 'Renamed.';
   renderList(); refreshPreview(); updateStatus();
 };
-$('ft').addEventListener('input', function (e) {
+function onFineTune(e) {
   var k = e.target.dataset.k; if (!k || !cur) return;
   var v = e.target.type === 'checkbox' ? e.target.checked : e.target.value;
   lib[cur].set = lib[cur].set || {}; lib[cur].set[k] = v; touch();
-});
+}
+$('ft').addEventListener('input', onFineTune);
+$('ftOwl').addEventListener('input', onFineTune);
 $('btnReset').onclick = function () { if (!cur) return; delete lib[cur].set; touch(); };
 
 $('btnNew').onclick = function () {
