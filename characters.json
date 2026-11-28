@@ -1,7 +1,10 @@
 {
   "rakib": {
     "name": "রাকিব",
-    "desc": "boy with black hair in a green shirt and blue shorts"
+    "desc": "boy with black hair in a green shirt and blue shorts",
+    "set": {
+      "shirt": "#a29544"
+    }
   },
   "rahim": {
     "name": "রহিম",
