@@ -36,20 +36,21 @@ var FALLBACK = '<svg viewBox="0 0 100 200"><circle cx="50" cy="30" r="22" fill="
 
 var library = {};
 
-// A role in a shot (e.g. "father") -> the character cast for it in story.cast -> description from characters.json.
-// An inline "desc" in a shot still works and wins; "mood" adds an expression for this shot only.
-function resolveDesc(c) {
+// A role in a shot (e.g. "father") -> the character cast for it in story.cast -> its entry in characters.json.
+// An inline "desc" in a shot still wins; "mood" adds an expression for this shot only.
+function resolveChar(c) {
   var key = (story.cast && story.cast[c.id]) || c.id;
-  var lib = library[key];
-  var base = c.desc || (lib && lib.desc) || '';
-  if (!base) console.warn('No character found for role "' + c.id + '" (cast: ' + key + ')');
-  return base + (c.mood ? ', ' + c.mood : '');
+  var lib = library[key] || {};
+  var desc = c.desc || lib.desc || '';
+  if (!desc) console.warn('No character found for role "' + c.id + '" (cast: ' + key + ')');
+  return { desc: desc, set: c.set || lib.set || null, mood: c.mood || '' };
 }
 
 function charData(c) {
   try {
     if (typeof window.drawCharacter === 'function') {
-      var out = window.drawCharacter(resolveDesc(c), c.pose || 'stand');
+      var rc = resolveChar(c);
+      var out = window.drawCharacter(rc.desc, c.pose || 'stand', rc.set, rc.mood);
       if (out) return { html: out, st: window.lastCharState || {} };
     }
   } catch (e) { console.error('drawCharacter failed:', e); }
