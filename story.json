@@ -1,286 +1,915 @@
 {
-  "shots": [
+ "shots": [
+  {
+   "bg": "banyanNight",
+   "chars": [],
+   "props": [
     {
-      "bg": "villageYard",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "text": "রিনার স্বামী করিম তিন বছর ধরে প্রবাসে।"
-      }
-    },
-    {
-      "bg": "interiorWall",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, holding a phone",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "props": [
-        {
-          "name": "calendar",
-          "x": 600,
-          "y": 430,
-          "w": 130
-        }
-      ],
-      "bubble": {
-        "who": "r",
-        "text": "প্রতি মাসে টাকা আসে, তবুও আমার মন ভরে না।"
-      }
-    },
-    {
-      "bg": "interiorWall",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, angry",
-          "x": 230,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        },
-        {
-          "id": "m",
-          "desc": "old woman in an olive saree with her head covered and a yellow blouse",
-          "x": 490,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "r",
-        "text": "মা, পাশের বাড়ির বউ নতুন সোনার চেইন পরেছে!"
-      }
-    },
-    {
-      "bg": "interiorWall",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, angry",
-          "x": 230,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        },
-        {
-          "id": "m",
-          "desc": "old woman in an olive saree with her head covered and a yellow blouse, sad",
-          "x": 490,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "m",
-        "text": "বউমা, করিম কত কষ্ট করে টাকা পাঠায়, জানো?"
-      }
-    },
-    {
-      "bg": "interiorWall",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, angry, holding a phone",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "r",
-        "text": "ঈদে আমার নতুন শাড়ি আর গয়না চাই। ওকে বলে দিচ্ছি।"
-      }
-    },
-    {
-      "bg": "interiorWall",
-      "chars": [
-        {
-          "id": "k",
-          "desc": "young man in a grey shirt with a mustache, sad",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "k",
-        "text": "আচ্ছা রিনা, আমি বেশি কাজ করে পাঠাবো।"
-      }
-    },
-    {
-      "bg": "interiorWall",
-      "chars": [
-        {
-          "id": "k",
-          "desc": "young man in a grey shirt with a mustache, sad",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "text": "সারাদিন কাজ, রাতে শুধু একটুকরো রুটি।"
-      }
-    },
-    {
-      "bg": "villageYard",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi",
-          "x": 230,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        },
-        {
-          "id": "m",
-          "desc": "old woman in an olive saree with her head covered and a yellow blouse, sad",
-          "x": 490,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "m",
-        "text": "করিম ফোনে বলল, ওর শরীরটা ভালো নেই।"
-      }
-    },
-    {
-      "bg": "villageYard",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, surprised",
-          "x": 230,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        },
-        {
-          "id": "m",
-          "desc": "old woman in an olive saree with her head covered and a yellow blouse, sad",
-          "x": 490,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "r",
-        "text": "কী! আমাকে তো কিছুই বলেনি!"
-      }
-    },
-    {
-      "bg": "villageYard",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, sad",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "r",
-        "text": "আমি শুধু নিজের চাওয়ার কথাই ভেবেছি..."
-      }
-    },
-    {
-      "bg": "interiorWall",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, crying, holding a phone",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "r",
-        "text": "করিম, আমার গয়না লাগবে না। তুমি ভালো থেকো।"
-      }
-    },
-    {
-      "bg": "interiorWall",
-      "chars": [
-        {
-          "id": "k",
-          "desc": "young man in a grey shirt with a mustache, happy",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "who": "k",
-        "text": "রিনা, তোমার এই কথাতেই আমার সব ক্লান্তি দূর হয়ে গেল।"
-      }
-    },
-    {
-      "bg": "villageYard",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, happy",
-          "x": 230,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        },
-        {
-          "id": "m",
-          "desc": "old woman in an olive saree with her head covered and a yellow blouse",
-          "x": 490,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "text": "সেদিন রিনা বুঝল, ভালোবাসা মানে দামি উপহার নয়, পাশে থাকা।"
-      }
-    },
-    {
-      "bg": "villageYard",
-      "chars": [
-        {
-          "id": "r",
-          "desc": "young woman in a blue saree with sleek black hair and a bindi, happy",
-          "x": 360,
-          "y": 830,
-          "w": 330,
-          "pose": "stand"
-        }
-      ],
-      "bubble": {
-        "text": "আমরাও কি কখনো নিজের চাওয়ায় কারও কষ্ট দেখতে ভুলে যাই?"
-      }
+     "name": "owlEyes",
+     "x": 360,
+     "y": 400,
+     "w": 150
     }
-  ]
+   ],
+   "bubble": {
+    "text": "একটা গ্রামের সবাই একটা পাখিকে অপয়া বলত।"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 360,
+     "y": 400,
+     "w": 150
+    }
+   ],
+   "bubble": {
+    "text": "তাড়ানোর সাতদিন পর যা দেখা গেল, গ্রাম চুপ হয়ে গেল!"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "text": "এই গ্রামের বটগাছে একটা পেঁচা থাকত।"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, surprised",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi, surprised",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi, surprised",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "text": "রাতে ডাকলেই সবাই বলত, ‘অপয়া!’"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, angry",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "who": "u",
+    "text": "ওই পেঁচা ডাকলেই বিপদ হয়!"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi, sad",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "who": "v2",
+    "text": "বুড়ি অসুস্থ হলো। বলেছিলাম না?"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, serious",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi, serious",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi, serious",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "caption": "সবাই বলে, তাই সত্যি?",
+   "dur": 3
+  },
+  {
+   "bg": "teaShop",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+     "x": 170,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts",
+     "x": 360,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi",
+     "x": 560,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "text": "পরদিন চায়ের দোকানে রাকিব বড়দের সামনে দাঁড়াল।"
+   }
+  },
+  {
+   "bg": "teaShop",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+     "x": 170,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts",
+     "x": 360,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi",
+     "x": 560,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "who": "r",
+    "text": "পেঁচা তো প্রতি রাতেই ডাকে। তাহলে প্রতি রাতে বিপদ হয় না কেন?"
+   }
+  },
+  {
+   "bg": "teaShop",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, angry",
+     "x": 170,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts, sad",
+     "x": 360,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi",
+     "x": 560,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "who": "u",
+    "text": "বড়রা যা বলে, তা-ই ঠিক। বেশি বুঝিস না।"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts, serious",
+     "x": 110,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "anim": "walk",
+     "toX": 260
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 360,
+     "y": 400,
+     "w": 150
+    }
+   ],
+   "bubble": {
+    "text": "সে রাতে রাকিব চুপিচুপি বটগাছের কাছে গেল।"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts, surprised",
+     "x": 200,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "rat",
+     "x": 540,
+     "y": 835,
+     "w": 110
+    },
+    {
+     "name": "owl",
+     "x": 520,
+     "y": 470,
+     "w": 130,
+     "toY": 825
+    }
+   ],
+   "bubble": {
+    "text": "পেঁচা নিঃশব্দে নেমে এসে একটা ইঁদুর ধরে নিল।"
+   },
+   "dur": 4
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts, surprised",
+     "x": 200,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owl",
+     "x": 520,
+     "y": 825,
+     "w": 130
+    }
+   ],
+   "bubble": {
+    "who": "r",
+    "text": "পেঁচা তো শুধু ডাকে না, ইঁদুরও ধরে!"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts",
+     "x": 140,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "anim": "walk",
+     "toX": 330
+    },
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, angry",
+     "x": 540,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "text": "রাকিব দৌড়ে গিয়ে সবাইকে বলল। কেউ শুনল না।"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, angry",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi, angry",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi, angry",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "who": "v1",
+    "text": "পাখিটাকে আজই তাড়াতে হবে!"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, angry",
+     "x": 140,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "anim": "wave"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi, angry",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "anim": "wave"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi, angry",
+     "x": 520,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "anim": "wave"
+    }
+   ],
+   "props": [
+    {
+     "name": "owl",
+     "x": 360,
+     "y": 440,
+     "w": 130
+    },
+    {
+     "name": "torch",
+     "x": 186,
+     "y": 775,
+     "w": 60
+    },
+    {
+     "name": "torch",
+     "x": 376,
+     "y": 775,
+     "w": 60
+    },
+    {
+     "name": "torch",
+     "x": 566,
+     "y": 775,
+     "w": 60
+    }
+   ],
+   "bubble": {
+    "text": "সবাই মিলে মশাল আর লাঠি নিয়ে এল।"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, angry",
+     "x": 140,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "anim": "wave"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi, angry",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "anim": "wave"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi, angry",
+     "x": 520,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "anim": "wave"
+    }
+   ],
+   "props": [
+    {
+     "name": "owl",
+     "x": 360,
+     "y": 440,
+     "w": 130,
+     "toX": 690,
+     "toY": 90,
+     "toScale": 0.3
+    },
+    {
+     "name": "torch",
+     "x": 186,
+     "y": 775,
+     "w": 60
+    },
+    {
+     "name": "torch",
+     "x": 376,
+     "y": 775,
+     "w": 60
+    },
+    {
+     "name": "torch",
+     "x": 566,
+     "y": 775,
+     "w": 60
+    }
+   ],
+   "bubble": {
+    "text": "পেঁচা উড়ে অন্ধকারে মিলিয়ে গেল।"
+   },
+   "dur": 3.5
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+     "x": 140,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi",
+     "x": 520,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "who": "v2",
+    "text": "যাক! অশুভ বিদায়!"
+   }
+  },
+  {
+   "bg": "barnInside",
+   "chars": [
+    {
+     "id": "h",
+     "desc": "man with a black mustache in a white panjabi",
+     "x": 360,
+     "y": 830,
+     "w": 280,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "sack",
+     "x": 110,
+     "y": 850,
+     "w": 140
+    }
+   ],
+   "bubble": {
+    "text": "এক সপ্তাহ পর সকালে গোলাঘরের দরজা খুলল।"
+   }
+  },
+  {
+   "bg": "barnInside",
+   "chars": [
+    {
+     "id": "h",
+     "desc": "man with a black mustache in a white panjabi, surprised",
+     "x": 360,
+     "y": 830,
+     "w": 280,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "sack",
+     "x": 110,
+     "y": 850,
+     "w": 140
+    },
+    {
+     "name": "ratPack",
+     "x": 360,
+     "y": 880,
+     "w": 700
+    }
+   ],
+   "bubble": {
+    "who": "h",
+    "text": "এ কী! শত শত ইঁদুর!"
+   }
+  },
+  {
+   "bg": "barnInside",
+   "chars": [
+    {
+     "id": "h",
+     "desc": "man with a black mustache in a white panjabi, sad",
+     "x": 360,
+     "y": 830,
+     "w": 280,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "sack",
+     "x": 110,
+     "y": 850,
+     "w": 140
+    },
+    {
+     "name": "sack",
+     "x": 610,
+     "y": 850,
+     "w": 140
+    },
+    {
+     "name": "ratPack",
+     "x": 360,
+     "y": 880,
+     "w": 700
+    }
+   ],
+   "bubble": {
+    "text": "ধানের বস্তা ছেঁড়া। সাতদিনে অর্ধেক ধান শেষ।"
+   }
+  },
+  {
+   "bg": "barnInside",
+   "chars": [
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts, sad",
+     "x": 200,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    },
+    {
+     "id": "h",
+     "desc": "man with a black mustache in a white panjabi, sad",
+     "x": 500,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "sack",
+     "x": 640,
+     "y": 850,
+     "w": 130
+    },
+    {
+     "name": "ratPack",
+     "x": 360,
+     "y": 880,
+     "w": 700
+    }
+   ],
+   "bubble": {
+    "who": "r",
+    "text": "ওটা তো আমাদের পাহারাদার ছিল।"
+   }
+  },
+  {
+   "bg": "banyanDay",
+   "chars": [
+    {
+     "id": "u",
+     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap, sad",
+     "x": 110,
+     "y": 830,
+     "w": 200,
+     "pose": "stand"
+    },
+    {
+     "id": "v1",
+     "desc": "man with dark skin and a red gamchha in a green panjabi, sad",
+     "x": 270,
+     "y": 830,
+     "w": 200,
+     "pose": "stand"
+    },
+    {
+     "id": "v2",
+     "desc": "woman with light skin in a red saree with a kolshi, sad",
+     "x": 430,
+     "y": 830,
+     "w": 200,
+     "pose": "stand"
+    },
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts, sad",
+     "x": 590,
+     "y": 830,
+     "w": 220,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "text": "সবাই চুপ। খালি বটগাছের দিকে তাকিয়ে।"
+   },
+   "dur": 4
+  },
+  {
+   "bg": "villageYard",
+   "chars": [
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts",
+     "x": 360,
+     "y": 830,
+     "w": 300,
+     "pose": "stand",
+     "anim": "wave"
+    }
+   ],
+   "caption": "একশো জন একই কথা বললেই সত্যি হয় না।",
+   "bubble": {
+    "text": "কিছু বিশ্বাস করার আগে একবার জিজ্ঞেস করুন: ‘কেন?’"
+   },
+   "dur": 5
+  },
+  {
+   "bg": "villageYard",
+   "chars": [
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts",
+     "x": 360,
+     "y": 830,
+     "w": 300,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "who": "r",
+    "text": "সবাই করছে বলে কিছু মেনে নিয়েছেন কখনো?"
+   }
+  },
+  {
+   "bg": "villageYard",
+   "chars": [
+    {
+     "id": "r",
+     "desc": "boy with black hair in a green shirt and blue shorts",
+     "x": 360,
+     "y": 830,
+     "w": 300,
+     "pose": "stand",
+     "anim": "jump"
+    }
+   ],
+   "caption": "আপনার অভিজ্ঞতা কমেন্টে জানান।",
+   "dur": 3
+  }
+ ]
 }

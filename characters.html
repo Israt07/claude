@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character library</title>
+<style>
+  body{margin:0;background:#f6f4ef;color:#1d1b18;font:15px/1.45 system-ui,'Segoe UI','Nirmala UI',sans-serif;padding:20px}
+  h1{font-size:22px;margin:0 0 4px} h2{font-size:17px;margin:28px 0 8px} .sub{color:#6b665e;margin:0 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+  .card{background:#fff;border:1px solid #e2ded6;border-radius:14px;padding:10px;text-align:center}
+  .card .pv{height:250px;background:#e3ecd2;border-radius:10px;display:flex;justify-content:center;align-items:flex-end;overflow:hidden}
+  .card .pv svg{height:100%;width:auto;display:block}
+  .card b{display:block;margin-top:8px;font-size:17px} .card code{color:#6b665e;font-size:12px}
+  .card p{margin:4px 0 0;font-size:12px;color:#6b665e;text-align:left}
+  .row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+  input,textarea,select{font:inherit;border:1px solid #e2ded6;border-radius:9px;padding:8px;background:#fff}
+  textarea{width:100%;max-width:720px;height:70px}
+  button{font:inherit;cursor:pointer;border:1px solid #5b5bd6;background:#5b5bd6;color:#fff;border-radius:9px;padding:8px 14px;font-weight:600}
+  button.s{background:#fff;color:#1d1b18;border-color:#e2ded6}
+  pre{background:#fff;border:1px solid #e2ded6;border-radius:10px;padding:10px;max-width:720px;overflow:auto;white-space:pre-wrap}
+  .moods{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;max-width:760px;margin-top:10px}
+  .moods .card{padding:4px;font-size:12px} .moods .pv{height:130px}
+</style>
+<script src="characters.js"></script>
+</head>
+<body>
+<h1>Character library</h1>
+<p class="sub">Characters saved in <code>characters.json</code>. A story casts them by role, e.g. <code>"father": "rahim"</code>.</p>
+<div class="grid" id="grid"></div>
+
+<h2>Design a new character</h2>
+<div class="row">
+  <input id="key" placeholder="key (e.g. salma)" size="14">
+  <input id="nm" placeholder="Bangla name (e.g. সালমা)" size="22">
+</div>
+<textarea id="desc" placeholder="e.g. young woman in a blue saree with sleek black hair and a bindi">young woman in a blue saree with sleek black hair and a bindi</textarea>
+<div class="row"><button id="pv">Preview</button><button class="s" id="cp">Copy JSON line</button></div>
+<div class="card" style="max-width:200px"><div class="pv" id="big"></div></div>
+<div class="moods" id="moods"></div>
+<pre id="out"></pre>
+<p class="sub">Copy the line, paste it into <code>characters.json</code> (add a comma after the previous entry), and save.</p>
+
+<script>
+var items = []; // {svg, st}
+function mount(box, desc, mood) {
+  var html = window.drawCharacter(desc + (mood ? ', ' + mood : ''), 'stand');
+  box.innerHTML = html;
+  items.push({ svg: box.querySelector('svg'), st: window.lastCharState });
+}
+function mkCard(key, name, desc) {
+  var c = document.createElement('div');
+  c.className = 'card';
+  c.innerHTML = '<div class="pv"></div><b></b><code></code><p></p>';
+  c.querySelector('b').textContent = name || key;
+  c.querySelector('code').textContent = key;
+  c.querySelector('p').textContent = desc;
+  mount(c.querySelector('.pv'), desc, '');
+  return c;
+}
+fetch('characters.json?' + Date.now()).then(function (r) { return r.json(); }).then(function (lib) {
+  var g = document.getElementById('grid');
+  Object.keys(lib).forEach(function (k) { g.appendChild(mkCard(k, lib[k].name, lib[k].desc)); });
+}).catch(function (e) { document.getElementById('grid').textContent = 'Could not load characters.json (' + e.message + ')'; });
+
+var MOODS = ['happy', 'sad', 'angry', 'surprised', 'serious', 'crying'];
+function preview() {
+  var d = document.getElementById('desc').value.trim();
+  var key = document.getElementById('key').value.trim() || 'new_character';
+  var nm = document.getElementById('nm').value.trim();
+  items = items.filter(function (i) { return i.svg && i.svg.isConnected; });
+  mount(document.getElementById('big'), d, '');
+  var m = document.getElementById('moods'); m.innerHTML = '';
+  MOODS.forEach(function (mood) {
+    var c = document.createElement('div'); c.className = 'card';
+    c.innerHTML = '<div class="pv"></div>' + mood;
+    mount(c.querySelector('.pv'), d, mood);
+    m.appendChild(c);
+  });
+  var entry = {}; entry[key] = { name: nm, desc: d };
+  var json = JSON.stringify(entry, null, 2); // "key": {...} wrapped in braces
+  document.getElementById('out').textContent = json.slice(json.indexOf('"'), json.lastIndexOf('}')).trim();
+}
+document.getElementById('pv').onclick = preview;
+document.getElementById('cp').onclick = function () {
+  preview();
+  var t = document.getElementById('out').textContent;
+  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).catch(function () {});
+};
+
+(function loop(now) {
+  var t = now / 1000;
+  items.forEach(function (i) { if (i.svg && i.svg.isConnected) window.animateCharacter(i.svg, i.st, 'idle', t, false); });
+  requestAnimationFrame(loop);
+})(0);
+preview();
+</script>
+</body>
+</html>

@@ -1,0 +1,901 @@
+{
+ "title": "পেঁচা (পর্ব ১)",
+ "cast": {
+  "boy": "rakib",
+  "father": "rahim",
+  "uncle": "karim",
+  "man": "salam",
+  "woman": "jorina"
+ },
+ "shots": [
+  {
+   "bg": "banyanNight",
+   "chars": [],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 360,
+     "y": 400,
+     "w": 150
+    }
+   ],
+   "bubble": {
+    "text": "একটা গ্রামের সবাই একটা পাখিকে অপয়া বলত।"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 360,
+     "y": 400,
+     "w": 150
+    }
+   ],
+   "bubble": {
+    "text": "তাড়ানোর সাতদিন পর যা দেখা গেল, গ্রাম চুপ হয়ে গেল!"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "woman",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "text": "এই গ্রামের বটগাছে একটা পেঁচা থাকত।"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "surprised"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "surprised"
+    },
+    {
+     "id": "woman",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "text": "রাতে ডাকলেই সবাই বলত, ‘অপয়া!’"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "woman",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "who": "uncle",
+    "text": "ওই পেঁচা ডাকলেই বিপদ হয়!"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "woman",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "who": "woman",
+    "text": "বুড়ি অসুস্থ হলো। বলেছিলাম না?"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "serious"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "serious"
+    },
+    {
+     "id": "woman",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "serious"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "caption": "সবাই বলে, তাই সত্যি?",
+   "dur": 3
+  },
+  {
+   "bg": "teaShop",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 170,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "boy",
+     "x": 360,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    },
+    {
+     "id": "man",
+     "x": 560,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "text": "পরদিন চায়ের দোকানে রাকিব বড়দের সামনে দাঁড়াল।"
+   }
+  },
+  {
+   "bg": "teaShop",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 170,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "boy",
+     "x": 360,
+     "y": 830,
+     "w": 260,
+     "pose": "stand"
+    },
+    {
+     "id": "man",
+     "x": 560,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "who": "boy",
+    "text": "পেঁচা তো প্রতি রাতেই ডাকে। তাহলে প্রতি রাতে বিপদ হয় না কেন?"
+   }
+  },
+  {
+   "bg": "teaShop",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 170,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry"
+    },
+    {
+     "id": "boy",
+     "x": 360,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "mood": "sad"
+    },
+    {
+     "id": "man",
+     "x": 560,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "who": "uncle",
+    "text": "বড়রা যা বলে, তা-ই ঠিক। বেশি বুঝিস না।"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "boy",
+     "x": 110,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "mood": "serious",
+     "anim": "walk",
+     "toX": 260
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 360,
+     "y": 400,
+     "w": 150
+    }
+   ],
+   "bubble": {
+    "text": "সে রাতে রাকিব চুপিচুপি বটগাছের কাছে গেল।"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "boy",
+     "x": 200,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "name": "rat",
+     "x": 540,
+     "y": 835,
+     "w": 110
+    },
+    {
+     "name": "owl",
+     "x": 520,
+     "y": 470,
+     "w": 130,
+     "toY": 825
+    }
+   ],
+   "bubble": {
+    "text": "পেঁচা নিঃশব্দে নেমে এসে একটা ইঁদুর ধরে নিল।"
+   },
+   "dur": 4
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "boy",
+     "x": 200,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "name": "owl",
+     "x": 520,
+     "y": 825,
+     "w": 130
+    }
+   ],
+   "bubble": {
+    "who": "boy",
+    "text": "পেঁচা তো শুধু ডাকে না, ইঁদুরও ধরে!"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "boy",
+     "x": 140,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "anim": "walk",
+     "toX": 330
+    },
+    {
+     "id": "uncle",
+     "x": 540,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "text": "রাকিব দৌড়ে গিয়ে সবাইকে বলল। কেউ শুনল না।"
+   }
+  },
+  {
+   "bg": "yardNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 150,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry"
+    },
+    {
+     "id": "woman",
+     "x": 510,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry"
+    }
+   ],
+   "props": [
+    {
+     "name": "owlEyes",
+     "x": 600,
+     "y": 395,
+     "w": 100
+    },
+    {
+     "name": "lantern",
+     "x": 665,
+     "y": 855,
+     "w": 80
+    }
+   ],
+   "bubble": {
+    "who": "man",
+    "text": "পাখিটাকে আজই তাড়াতে হবে!"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 140,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry",
+     "anim": "wave"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry",
+     "anim": "wave"
+    },
+    {
+     "id": "woman",
+     "x": 520,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry",
+     "anim": "wave"
+    }
+   ],
+   "props": [
+    {
+     "name": "owl",
+     "x": 360,
+     "y": 440,
+     "w": 130
+    },
+    {
+     "name": "torch",
+     "x": 186,
+     "y": 775,
+     "w": 60
+    },
+    {
+     "name": "torch",
+     "x": 376,
+     "y": 775,
+     "w": 60
+    },
+    {
+     "name": "torch",
+     "x": 566,
+     "y": 775,
+     "w": 60
+    }
+   ],
+   "bubble": {
+    "text": "সবাই মিলে মশাল আর লাঠি নিয়ে এল।"
+   }
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 140,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry",
+     "anim": "wave"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry",
+     "anim": "wave"
+    },
+    {
+     "id": "woman",
+     "x": 520,
+     "y": 830,
+     "w": 240,
+     "pose": "stand",
+     "mood": "angry",
+     "anim": "wave"
+    }
+   ],
+   "props": [
+    {
+     "name": "owl",
+     "x": 360,
+     "y": 440,
+     "w": 130,
+     "toX": 690,
+     "toY": 90,
+     "toScale": 0.3
+    },
+    {
+     "name": "torch",
+     "x": 186,
+     "y": 775,
+     "w": 60
+    },
+    {
+     "name": "torch",
+     "x": 376,
+     "y": 775,
+     "w": 60
+    },
+    {
+     "name": "torch",
+     "x": 566,
+     "y": 775,
+     "w": 60
+    }
+   ],
+   "bubble": {
+    "text": "পেঁচা উড়ে অন্ধকারে মিলিয়ে গেল।"
+   },
+   "dur": 3.5
+  },
+  {
+   "bg": "banyanNight",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 140,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "man",
+     "x": 330,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    },
+    {
+     "id": "woman",
+     "x": 520,
+     "y": 830,
+     "w": 240,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "who": "woman",
+    "text": "যাক! অশুভ বিদায়!"
+   }
+  },
+  {
+   "bg": "barnInside",
+   "chars": [
+    {
+     "id": "father",
+     "x": 360,
+     "y": 830,
+     "w": 280,
+     "pose": "stand"
+    }
+   ],
+   "props": [
+    {
+     "name": "sack",
+     "x": 110,
+     "y": 850,
+     "w": 140
+    }
+   ],
+   "bubble": {
+    "text": "এক সপ্তাহ পর সকালে গোলাঘরের দরজা খুলল।"
+   }
+  },
+  {
+   "bg": "barnInside",
+   "chars": [
+    {
+     "id": "father",
+     "x": 360,
+     "y": 830,
+     "w": 280,
+     "pose": "stand",
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "name": "sack",
+     "x": 110,
+     "y": 850,
+     "w": 140
+    },
+    {
+     "name": "ratPack",
+     "x": 360,
+     "y": 880,
+     "w": 700
+    }
+   ],
+   "bubble": {
+    "who": "father",
+    "text": "এ কী! শত শত ইঁদুর!"
+   }
+  },
+  {
+   "bg": "barnInside",
+   "chars": [
+    {
+     "id": "father",
+     "x": 360,
+     "y": 830,
+     "w": 280,
+     "pose": "stand",
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    {
+     "name": "sack",
+     "x": 110,
+     "y": 850,
+     "w": 140
+    },
+    {
+     "name": "sack",
+     "x": 610,
+     "y": 850,
+     "w": 140
+    },
+    {
+     "name": "ratPack",
+     "x": 360,
+     "y": 880,
+     "w": 700
+    }
+   ],
+   "bubble": {
+    "text": "ধানের বস্তা ছেঁড়া। সাতদিনে অর্ধেক ধান শেষ।"
+   }
+  },
+  {
+   "bg": "barnInside",
+   "chars": [
+    {
+     "id": "boy",
+     "x": 200,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "mood": "sad"
+    },
+    {
+     "id": "father",
+     "x": 500,
+     "y": 830,
+     "w": 260,
+     "pose": "stand",
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    {
+     "name": "sack",
+     "x": 640,
+     "y": 850,
+     "w": 130
+    },
+    {
+     "name": "ratPack",
+     "x": 360,
+     "y": 880,
+     "w": 700
+    }
+   ],
+   "bubble": {
+    "who": "boy",
+    "text": "ওটা তো আমাদের পাহারাদার ছিল।"
+   }
+  },
+  {
+   "bg": "banyanDay",
+   "chars": [
+    {
+     "id": "uncle",
+     "x": 110,
+     "y": 830,
+     "w": 200,
+     "pose": "stand",
+     "mood": "sad"
+    },
+    {
+     "id": "man",
+     "x": 270,
+     "y": 830,
+     "w": 200,
+     "pose": "stand",
+     "mood": "sad"
+    },
+    {
+     "id": "woman",
+     "x": 430,
+     "y": 830,
+     "w": 200,
+     "pose": "stand",
+     "mood": "sad"
+    },
+    {
+     "id": "boy",
+     "x": 590,
+     "y": 830,
+     "w": 220,
+     "pose": "stand",
+     "mood": "sad"
+    }
+   ],
+   "bubble": {
+    "text": "সবাই চুপ। খালি বটগাছের দিকে তাকিয়ে।"
+   },
+   "dur": 4
+  },
+  {
+   "bg": "villageYard",
+   "chars": [
+    {
+     "id": "boy",
+     "x": 360,
+     "y": 830,
+     "w": 300,
+     "pose": "stand",
+     "anim": "wave"
+    }
+   ],
+   "caption": "একশো জন একই কথা বললেই সত্যি হয় না।",
+   "bubble": {
+    "text": "কিছু বিশ্বাস করার আগে একবার জিজ্ঞেস করুন: ‘কেন?’"
+   },
+   "dur": 5
+  },
+  {
+   "bg": "villageYard",
+   "chars": [
+    {
+     "id": "boy",
+     "x": 360,
+     "y": 830,
+     "w": 300,
+     "pose": "stand"
+    }
+   ],
+   "bubble": {
+    "who": "boy",
+    "text": "সবাই করছে বলে কিছু মেনে নিয়েছেন কখনো?"
+   }
+  },
+  {
+   "bg": "villageYard",
+   "chars": [
+    {
+     "id": "boy",
+     "x": 360,
+     "y": 830,
+     "w": 300,
+     "pose": "stand",
+     "anim": "jump"
+    }
+   ],
+   "caption": "আপনার অভিজ্ঞতা কমেন্টে জানান।",
+   "dur": 3
+  }
+ ]
+}
