@@ -38,5 +38,14 @@ const outFile = name ? 'video_' + name + '.mp4' : 'video.mp4';
   ff.stdin.end();
   await done;
   await browser.close();
+  // add the voice track if voice.js made one
+  const fs = require('fs');
+  const voice = 'audio/' + (name || 'main') + '/voice.mp3';
+  if (fs.existsSync(voice)) {
+    const finalFile = outFile.replace('.mp4', '_voice.mp4');
+    await new Promise((res) => spawn('ffmpeg', ['-y', '-loglevel', 'error', '-i', outFile, '-i', voice,
+      '-c:v', 'copy', '-c:a', 'aac', '-shortest', finalFile], { stdio: 'inherit' }).on('close', res));
+    console.log('Voice added: ' + finalFile);
+  }
   console.log('Done. ' + outFile + ' written (' + frames + ' frames, ' + (frames / FPS).toFixed(1) + 's).');
 })();

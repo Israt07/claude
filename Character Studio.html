@@ -419,6 +419,9 @@
         function sync() {
             document.querySelectorAll('#ctl [data-k]').forEach(el => { const v = S[el.dataset.k]; if (el.type === 'checkbox') el.checked = v; else el.value = v });
             document.querySelectorAll('#anims button').forEach(b => b.classList.toggle('on', b.dataset.a === S.anim));
+            // Show Hairband color picker only when hairband is selected as hat
+            const bandLbl = document.querySelector('#ctl [data-k="band"]');
+            if (bandLbl) bandLbl.parentElement.style.display = (S.hat === 'hairband') ? '' : 'none';
         }
         const pick = a => a[Math.random() * a.length | 0], rc = () => pick(Object.values(C));
         document.getElementById('go').onclick = build2;
